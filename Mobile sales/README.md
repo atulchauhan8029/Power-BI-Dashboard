@@ -21,12 +21,8 @@
 4. [Dashboard Pages](#-dashboard-pages)
 5. [Key Insights](#-key-insights)
 6. [Data Preparation & Modelling](#-data-preparation--modelling)
-7. [DAX Measures](#-dax-measures)
-8. [Tools & Skills Used](#-tools--skills-used)
-9. [Repository Structure](#-repository-structure)
-10. [How to Use](#-how-to-use)
-11. [Future Improvements](#-future-improvements)
-12. [Author](#-author)
+7. [Tools & Skills Used](#-tools--skills-used)
+8. [Author](#-author)
 
 ---
 
