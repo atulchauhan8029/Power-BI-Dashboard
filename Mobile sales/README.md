@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📱 Mobile Sales Analytics Dashboard
+#  Mobile Sales Analytics Dashboard
 
 ### An interactive Power BI dashboard analysing 3 years of mobile phone sales across brands, models, cities and payment methods
 
@@ -13,7 +13,7 @@
 
 ---
 
-## 📌 Table of Contents
+## Table of Contents
 
 1. [Project Overview](#-project-overview)
 2. [Business Questions Answered](#-business-questions-answered)
@@ -30,7 +30,7 @@
 
 ---
 
-## 🎯 Project Overview
+##  Project Overview
 
 This project is an end-to-end **sales analytics dashboard built in Power BI** for a mobile phone retailer. It turns **3,835 raw transactions (Oct 2021 – Oct 2024)** into a clean, interactive report that helps a sales manager quickly see **how much is selling, what is selling, where, to whom, and how sales are trending over time.**
 
@@ -38,7 +38,7 @@ The report is split into three pages: a **main performance dashboard**, a **Same
 
 ---
 
-## ❓ Business Questions Answered
+##  Business Questions Answered
 
 - What are the **total sales, units sold, number of transactions and average price**?
 - Which **brands and mobile models** generate the most revenue?
@@ -51,7 +51,7 @@ The report is split into three pages: a **main performance dashboard**, a **Same
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 | Property | Details |
 |---|---|
@@ -78,14 +78,14 @@ The report is split into three pages: a **main performance dashboard**, a **Same
 | `Payment Method` | UPI / Debit Card / Credit Card / Cash |
 | `Customer Ratings` | Rating from 1 to 5 |
 
-> ⚠️ *Add a one-line note here on where the data comes from (e.g. "sample dataset used for learning purposes"). Customer names in this file are not real customer data.*
 
 ---
 
-## 🖥️ Dashboard Pages
+## Dashboard Pages
 
 ### 1️⃣ Dashboard (Main Overview)
-![Dashboard](images/Dashboard.png)
+<img width="1305" height="732" alt="Dashboard" src="https://github.com/user-attachments/assets/2467402d-0ee2-4174-8f2b-ec8eb107c61a" />
+
 
 - **KPI cards:** Total Sales (769M), Total Quantity (19K), Transactions (4K), Average Price (40.11K)
 - **Map:** total sales by city
@@ -98,25 +98,25 @@ The report is split into three pages: a **main performance dashboard**, a **Same
 - **Filters:** Mobile Model, Payment Method and Brand dropdowns, plus month buttons
 
 ### 2️⃣ Same Period Last Year
-![Same Period Last Year](images/Same_Period_Last_Year.png)
+<img width="1306" height="732" alt="Same Period Last Year" src="https://github.com/user-attachments/assets/43011f0d-2973-4631-a6f6-26fb2488bfb5" />
+
 
 Compares **Total Sales vs Same Period Last Year** by year, quarter and month using a table and clustered column charts. Note: for the partial year 2024 the comparison column shows the full year 2023.
 
 ### 3️⃣ MTD (Month-to-Date)
-![MTD](images/MTD.png)
+<img width="1300" height="727" alt="MTD" src="https://github.com/user-attachments/assets/8d4f78bc-f08d-49c6-a6b9-ba93297c0bd4" />
+
 
 A full-width line chart showing how sales **build up day by day within a month**, filterable by month, year, mobile model and payment method. The screenshot shows May 2022: ₹23M sales, 531 units, 109 transactions.
 
-### 🧭 Navigation & Design
+###  Navigation & Design
 - Page navigator for one-click switching between pages (Dashboard, Same Period Last Year, MTD)
 - Consistent logo, icon set, rounded cards and colour theme across all pages
 - Dropdown slicers kept in a fixed header so filters work the same on every page
 
 ---
 
-## 💡 Key Insights
-
-> Figures below are calculated from the dataset (Total Sales = Units Sold × Price Per Unit).
+##  Key Insights
 
 | # | Insight |
 |---|---|
@@ -132,7 +132,7 @@ A full-width line chart showing how sales **build up day by day within a month**
 
 ---
 
-## 🛠️ Data Preparation & Modelling
+##  Data Preparation & Modelling
 
 **Data cleaning (Power Query)**
 - Combined `Day`, `Month`, `Year` into a single `Date` column
@@ -147,27 +147,7 @@ A full-width line chart showing how sales **build up day by day within a month**
 
 ---
 
-## 🧮 DAX Measures
-
-The report uses these measures: **Total Sales, Total Quantity, Transactions, Average Price, Same Period Last Year, MTD** and **Rating Status** (rating grouping used by the funnel chart).
-
-```DAX
--- Replace with the exact formulas from your .pbix before publishing
-Total Sales    = SUMX ( Sales_Data, Sales_Data[Units Sold] * Sales_Data[Price Per Unit] )
-Total Quantity = SUM ( Sales_Data[Units Sold] )
-Transactions   = COUNTROWS ( Sales_Data )
-Average Price  = AVERAGE ( Sales_Data[Price Per Unit] )
-
-Same Period Last Year =
-CALCULATE ( [Total Sales], SAMEPERIODLASTYEAR ( Custom_Calendar[Date] ) )
-
-MTD =
-TOTALMTD ( [Total Sales], Custom_Calendar[Date] )
-```
-
----
-
-## 🧰 Tools & Skills Used
+##  Tools & Skills Used
 
 | Tool | Purpose |
 |---|---|
@@ -180,56 +160,11 @@ TOTALMTD ( [Total Sales], Custom_Calendar[Date] )
 
 ---
 
-## 📁 Repository Structure
-
-```
-Mobile-Sales-Power-BI-Dashboard/
-│
-├── 📊 Mobile_sales_dashboard.pbix      # Power BI report file
-├── 📄 Mobile_Sales_Data.xlsx           # Source dataset
-├── 📘 README.md                        # Project documentation
-│
-├── 🖼️ images/                          # Dashboard screenshots
-│   ├── Dashboard.png
-│   ├── Same_Period_Last_Year.png
-│   └── MTD.png
-│
-└── 📑 docs/
-    └── Mobile_Sales_Dashboard.pdf      # PDF export of the report
-```
-
----
-
-## ▶️ How to Use
-
-1. **Clone** the repository
-   ```bash
-   git clone https://github.com/<your-username>/Mobile-Sales-Power-BI-Dashboard.git
-   ```
-2. Install **[Power BI Desktop](https://powerbi.microsoft.com/desktop/)** (free, Windows)
-3. Open `Mobile_sales_dashboard.pbix`
-4. If prompted, go to **Home → Transform data → Data source settings** and point the source to your local copy of `Mobile_Sales_Data.xlsx`
-5. Click **Refresh** and use the slicers and page navigator to explore
-
----
-
-## 🚀 Future Improvements
-
-- Add **profit and margin** analysis if cost data becomes available
-- Add **customer age-group** analysis (the data already includes age)
-- Add **forecasting** for the next 3–6 months
-- Add **drill-through** pages for city and brand
-- Publish to **Power BI Service** with scheduled refresh
-
----
-
 ## 👤 Author
 
 **Atul Chauhan**
 BBA Graduate | Aspiring Data Analyst | New Delhi, India
 Skills: SQL · Advanced Excel · Power BI · Python · Statistics
-
-📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
 
 ---
 
