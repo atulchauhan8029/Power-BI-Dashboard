@@ -1,4 +1,4 @@
-# 🏦 Bank Loan Analytics Dashboard | Power BI
+#  Bank Loan Analytics Dashboard | Power BI
 
 > An interactive two-page Power BI dashboard that monitors a bank's loan portfolio: application volumes, funded vs. received amounts, interest rates, DTI, and **Good vs. Bad loan performance**.
 
@@ -8,12 +8,13 @@
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
 
 <p align="center">
-  <img src="images/dashboard-summary.png" alt="Bank Loan Analytics Dashboard - Summary page" width="90%">
+<img width="1196" height="672" alt="Summary" src="https://github.com/user-attachments/assets/135590f8-1503-4a01-828f-314e3bd3dc8b" />
+
 </p>
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project analyses **38,576 loan applications** to give lending managers a single view of portfolio size, repayment performance and borrower profile.
 
@@ -24,15 +25,13 @@ This project analyses **38,576 loan applications** to give lending managers a si
 | **Core question** | How healthy is the loan book, and where do loan applications come from? |
 | **Tools** | Power BI Desktop, Power Query, DAX, Excel |
 
-> **Data source:** `[ADD: where the dataset came from – e.g. Kaggle link / course dataset / company-provided]`
 
 ---
 
-## 🎯 Business Problem
+##  Business Problem
 
-To monitor and assess the bank's lending activities and performance, a comprehensive **Bank Loan Report** was required. It should provide insights into key loan metrics and how they change over time, helping the bank make data-driven decisions, track the health of its loan portfolio and identify trends that can inform lending strategy. *(Based on the project's Problem Statement document.)*
-
-## ✅ Project Objectives
+To monitor and assess the bank's lending activities and performance, a comprehensive **Bank Loan Report** was required. It should provide insights into key loan metrics and how they change over time, helping the bank make data-driven decisions, track the health of its loan portfolio and identify trends that can inform lending strategy.
+##  Project Objectives
 
 - Track core lending KPIs: applications, funded amount, amount received, average interest rate and average DTI.
 - Separate the portfolio into **Good Loans** and **Bad Loans** and compare their funded vs. repaid amounts.
@@ -42,23 +41,21 @@ To monitor and assess the bank's lending activities and performance, a comprehen
 
 ---
 
-## 📊 Key Performance Indicators (KPIs)
+##  Key Performance Indicators (KPIs)
 
 | KPI | Value | Definition |
 |---|---|---|
-| 📄 **Total Loan Applications** | **38,576** | Count of loan IDs |
-| 💰 **Total Funded Amount** | **435.8M** | Sum of `LOAN_AMOUNT` |
-| 💵 **Total Amount Received** | **473.1M** | Sum of `TOTAL_PAYMENT` |
-| 📈 **Average Interest Rate** | **12%** | Average of `INT_RATE` (12.05% before card rounding) |
-| ⚖️ **Average DTI Ratio** | **13.3%** | Average of `DTI` |
-| ✅ **Good Loan %** | **86.18%** (33,243 loans) | Fully Paid + Current ÷ all loans |
-| ❌ **Bad Loan %** | **13.82%** (5,333 loans) | Charged Off ÷ all loans |
+|  **Total Loan Applications** | **38,576** | Count of loan IDs |
+|  **Total Funded Amount** | **435.8M** | Sum of `LOAN_AMOUNT` |
+|  **Total Amount Received** | **473.1M** | Sum of `TOTAL_PAYMENT` |
+|  **Average Interest Rate** | **12%** | Average of `INT_RATE` (12.05% before card rounding) |
+|  **Average DTI Ratio** | **13.3%** | Average of `DTI` |
+|  **Good Loan %** | **86.18%** (33,243 loans) | Fully Paid + Current ÷ all loans |
+|  **Bad Loan %** | **13.82%** (5,333 loans) | Charged Off ÷ all loans |
 
-> `[VERIFY: currency – the dashboard shows 435.8M / 473.1M without a currency symbol. Add USD/INR/etc. here once confirmed.]`
 
----
 
-## ✨ Dashboard Features
+##  Dashboard Features
 
 | Page | Visual | What it shows |
 |---|---|---|
@@ -73,25 +70,27 @@ To monitor and assess the bank's lending activities and performance, a comprehen
 
 **Interactivity**
 
-- 🔘 **Grade slicer** (A–G) across the top of both pages
-- 🔘 **Purpose slicer** (14 loan purposes) down the left side of both pages
-- 🔄 **Reset Filter** button (clears all slicers)
-- 🧭 **Page navigator** to switch between *Summary* and *Overview*
-- 🎨 Custom dark theme: background `#0B0D12`, visual background `#11151C`, borders `#232A35`, gold accent `#F5A524`, KPI values `#F0E199`
+-  **Grade slicer** (A–G) across the top of both pages
+-  **Purpose slicer** (14 loan purposes) down the left side of both pages
+-  **Reset Filter** button (clears all slicers)
+-  **Page navigator** to switch between *Summary* and *Overview*
+-  Custom dark theme: background `#0B0D12`, visual background `#11151C`, borders `#232A35`, gold accent `#F5A524`, KPI values `#F0E199`
 
 ---
 
 ## 🖼️ Dashboard Screenshots
 
 ### Summary Page
-![Summary Page](images/dashboard-summary.png)
+<img width="1196" height="672" alt="Summary" src="https://github.com/user-attachments/assets/c1d375bd-0025-4a76-bc1d-ef4feb2c7446" />
+
 
 ### Overview Page
-![Overview Page](images/dashboard-overview.png)
+<img width="1198" height="675" alt="Overview" src="https://github.com/user-attachments/assets/d6c2e13f-4069-4981-8fc6-e1ddb1bf71e2" />
+
 
 ---
 
-## 🛠️ Tools and Technologies Used
+##  Tools and Technologies Used
 
 | Tool | Purpose |
 |---|---|
@@ -138,7 +137,7 @@ Column definitions: [`data/README.md`](data/README.md)
 
 ---
 
-## 🧮 Important DAX Measures
+##  Important DAX Measures
 
 All nine measures below are copied exactly from the PBIX (full list in [`docs/DAX_Measures.md`](docs/DAX_Measures.md)).
 
@@ -166,7 +165,7 @@ Bad Loan %  = DIVIDE([Bad Loan Application],   [Total Loan Applications], 0)
 
 ---
 
-## 💡 Key Business Insights
+##  Key Business Insights
 
 | # | Insight |
 |---|---|
@@ -182,7 +181,7 @@ Detailed explained write-up: [`reports/Bank_Loan_Insights_Report.pdf`](reports/B
 
 ---
 
-## 🚀 Business Recommendations
+##  Business Recommendations
 
 Based on the dashboard findings:
 
@@ -191,28 +190,6 @@ Based on the dashboard findings:
 3. **Prioritise Debt Consolidation** processes, as it is the largest loan purpose.
 
 ---
-
-## 📁 Project Folder Structure
-
-```
-Bank-Loan-Analytics-Power-BI-Dashboard/
-├── README.md
-├── dashboard/
-│   └── Bank_Loan_Analysis.pbix
-├── data/
-│   ├── Financial_loan_data.xlsx
-│   └── README.md                  # data dictionary & source
-├── images/
-│   ├── dashboard-summary.png
-│   └── dashboard-overview.png
-├── docs/
-│   ├── DAX_Measures.md
-│   ├── Power_Query_Steps.md
-│   ├── Problem_Statement.pptx
-│   └── Data_Dictionary_Source.pdf
-└── reports/
-    └── Bank_Loan_Insights_Report.pdf
-```
 
 ---
 
@@ -229,7 +206,7 @@ Bank-Loan-Analytics-Power-BI-Dashboard/
 
 ---
 
-## ▶️ How to Use or Explore the Project
+##  How to Use or Explore the Project
 
 1. **Clone or download** this repository.
 2. Install **Power BI Desktop** (free, Windows).
@@ -241,7 +218,7 @@ Bank-Loan-Analytics-Power-BI-Dashboard/
 
 ---
 
-## 🏁 Project Conclusion
+##  Project Conclusion
 
 The dashboard shows a portfolio that is mostly healthy (**86.18% Good loans**) and growing rapidly through 2021, but it also isolates the loans that hurt performance: **5,333 Charged Off loans recovered only 37.3M of 65.5M funded**. It highlights where recovery and pricing deserve closer attention.
 
@@ -251,10 +228,5 @@ The dashboard shows a portfolio that is mostly healthy (**86.18% Good loans**) a
 
 ## 👤 Author
 
-**Atul Chauhan** – Aspiring Data Analyst | New Delhi, India
+**Atul Chauhan** –  New Delhi, India
 
-🔗 LinkedIn: `[ADD LINK]`  |  💻 GitHub: `[ADD LINK]`  |  ✉️ Email: `[ADD EMAIL]`
-
-## 🙏 Acknowledgements
-
-`[ADD if applicable: course / mentor / tutorial / dataset provider credit]`
