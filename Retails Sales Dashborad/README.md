@@ -1,4 +1,4 @@
-# 🛒 Retail Sales Performance Dashboard | Power BI
+#  Retail Sales Performance Dashboard | Power BI
 
 > An interactive Power BI dashboard that tracks **sales, profit, margin, discounts and units sold** across countries, customer segments and products, built with DAX measures on a sales dataset of 700 transactions.
 
@@ -8,7 +8,7 @@
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project analyses retail sales performance in a single-page Power BI report. It gives a business user one place to see **how much was sold, how much profit was made, and where margin is won or lost**, and to drill into the data by **Country, Segment and Year**.
 
@@ -23,11 +23,11 @@ This project analyses retail sales performance in a single-page Power BI report.
 
 ---
 
-## 🎯 Business Problem
+##  Business Problem
 
 Management needs to know **which markets, customer segments and products drive revenue and, more importantly, profit**, and whether **discounting** is helping or hurting profitability. Raw transaction data cannot answer this quickly, so the dashboard consolidates the key metrics and lets users filter instantly.
 
-## ✅ Project Objectives
+##  Project Objectives
 
 - Monitor headline performance: sales, profit, profit margin, units sold, COGS and discounts
 - Compare performance by **product, country and segment**
@@ -37,24 +37,22 @@ Management needs to know **which markets, customer segments and products drive r
 
 ---
 
-## 📊 Key Performance Indicators (KPIs)
+##  Key Performance Indicators (KPIs)
 
 The KPI card on the dashboard shows six metrics. Values below are calculated from the dataset inside the `.pbix` file.
 
 | KPI | All data (Sep 2013 – Dec 2014) | Year 2014 only |
 |---|---:|---:|
-| 💰 **Total Sales** | **118.73M** | 92.31M |
-| 📈 **Total Profit** | **16.89M** | 13.02M |
-| 🎯 **Profit Margin** | **14.23%** | 14.10% |
-| 📦 **Total Units Sold** | **1,125,806** | 861,132 |
-| 🏭 **Total COGS** | 101.83M | 79.30M |
-| 🏷️ **Total Discount** | 9.21M | 7.06M |
-
-> ⚠️ `[VERIFY]` The Year slicer is saved with **2014** selected, so the dashboard likely opens on the 2014 column. Check these numbers against your screenshot before publishing. Note that 2013 contains only **4 months** (Sep–Dec), so 2013 vs 2014 is not a like-for-like comparison.
+|  **Total Sales** | **118.73M** | 92.31M |
+|  **Total Profit** | **16.89M** | 13.02M |
+|  **Profit Margin** | **14.23%** | 14.10% |
+|  **Total Units Sold** | **1,125,806** | 861,132 |
+|  **Total COGS** | 101.83M | 79.30M |
+|  **Total Discount** | 9.21M | 7.06M |
 
 ---
 
-## 🧩 Dashboard Features
+##  Dashboard Features
 
 | Visual | Type | Fields used |
 |---|---|---|
@@ -71,22 +69,13 @@ The KPI card on the dashboard shows six metrics. Values below are calculated fro
 
 ---
 
-## 🖼️ Dashboard Screenshots
+##  Dashboard Screenshots
 
-> 📷 Add your screenshots to the `images/` folder using these exact file names.
+<img width="1198" height="672" alt="Dashboard" src="https://github.com/user-attachments/assets/98930aee-bada-4a46-b276-f8df58100c19" />
 
-### Full dashboard
-![Dashboard Overview](images/dashboard_overview.png)
 
-### Filtered view: Enterprise segment (shows negative profit)
-![Enterprise Segment View](images/dashboard_enterprise_segment.png)
 
-### Data model view
-![Data Model](images/data_model_view.png)
-
----
-
-## 🛠️ Tools and Technologies Used
+##  Tools and Technologies Used
 
 | Tool | Purpose |
 |---|---|
@@ -97,7 +86,7 @@ The KPI card on the dashboard shows six metrics. Values below are calculated fro
 
 ---
 
-## 🧹 Data Cleaning and Transformation
+##  Data Cleaning and Transformation
 
 **Power Query steps found in the file:**
 
@@ -117,7 +106,7 @@ The KPI card on the dashboard shows six metrics. Values below are calculated fro
 
 ---
 
-## 🗂️ Data Modelling
+##  Data Modelling
 
 | Table | Type | Role |
 |---|---|---|
@@ -126,11 +115,10 @@ The KPI card on the dashboard shows six metrics. Values below are calculated fro
 
 Dimensions available for slicing: `Country`, `Segment`, `Product`, `Discount Band`, `Year`.
 
-> ⚠️ `[VERIFY – IMPORTANT]` I could not detect a relationship between `DateTable[Date]` and `financials[Date]` in the file. The Year slicer and Monthly Sales Trend rely on `DateTable`. In Power BI Desktop open **Model view** and confirm a one-to-many relationship (`DateTable[Date]` → `financials[Date]`) exists. Then update this section and add the Model view screenshot.
 
 ---
 
-## 🧮 Important DAX Measures
+##  Important DAX Measures
 
 All measures are in the `financials` table and match the `.pbix` file exactly.
 
@@ -170,12 +158,9 @@ Year       = YEAR(DateTable[Date])
 Month      = MONTH(DateTable[Date])
 Month Name = FORMAT('DateTable'[Date], "MMMM")
 ```
-
-> Note: `Average Selling Price`, `Discount Rate %`, `Total Gross sales` and `Total Unit Sold` exist in the model, but I did not find them on the dashboard page. The KPI card shows units sold using a direct sum of the `Units Sold` column. Full notes: [`docs/dax_measures.md`](docs/dax_measures.md).
-
 ---
 
-## 💡 Key Business Insights
+##  Key Business Insights
 
 All figures are from the full dataset (Sep 2013 – Dec 2014) unless stated.
 
@@ -192,7 +177,7 @@ All figures are from the full dataset (Sep 2013 – Dec 2014) unless stated.
 | 9 | **Strong year-end seasonality in 2014** | Oct (12.38M) and Dec (12.00M) = 26.4% of 2014 sales |
 | 10 | **Small, very high-margin segments** | Channel Partners 73.1% margin and Midmarket 27.7%, but only 3.5% of sales combined |
 
-## 📌 Business Recommendations
+##  Business Recommendations
 
 These are suggestions drawn from the numbers above. Test them with business context before acting.
 
@@ -206,30 +191,9 @@ These are suggestions drawn from the numbers above. Test them with business cont
 > Full analysis with charts: [`docs/Project_Insights_Report.pdf`](docs/Project_Insights_Report.pdf)
 
 ---
-
-## 📁 Project Folder Structure
-
-```
-retail-sales-performance-dashboard/
-│
-├── README.md
-├── dashboard/
-│   └── Retail_Sales_Performance_Dashboard.pbix
-├── data/
-│   └── Financial_Sample.xlsx
-├── images/
-│   ├── dashboard_overview.png
-│   ├── dashboard_enterprise_segment.png
-│   └── data_model_view.png
-└── docs/
-    ├── dax_measures.md
-    ├── power_query.md
-    └── Project_Insights_Report.pdf
-```
-
 ---
 
-## 🎓 Skills Demonstrated
+##  Skills Demonstrated
 
 | Area | Skills |
 |---|---|
@@ -242,7 +206,7 @@ retail-sales-performance-dashboard/
 
 ---
 
-## 🚀 How to Use or Explore the Project
+## How to Use or Explore the Project
 
 1. **Download** `dashboard/Retail_Sales_Performance_Dashboard.pbix`
 2. Open it in **Power BI Desktop** (free, Windows)
@@ -252,13 +216,12 @@ retail-sales-performance-dashboard/
 
 ---
 
-## ✅ Project Conclusion
+##  Project Conclusion
 
 The dashboard shows a business with **14.2% overall profit margin on 118.7M in sales**, driven mainly by the **Government segment**, with a clear problem in **Enterprise**, which sells 19.6M but loses money, and a clear link between **heavy discounting and weaker margins**. These findings show where to act first: discount discipline, Enterprise pricing and Q4 planning.
 
 ---
 
-## 👤 Author
+##  Author
 
 **Atul Chauhan**
-🔗 LinkedIn: `[ADD LINK]` · 📧 Email: `[ADD EMAIL]` · 💻 GitHub: `[ADD LINK]`
